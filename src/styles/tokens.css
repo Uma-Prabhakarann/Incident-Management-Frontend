@@ -1,0 +1,49 @@
+
+:root {
+  /* Brand Colors */
+  --color-primary: #8B5CF6;
+  --color-primary-hover: #7C3AED;
+  --color-cyan: #22D3EE;
+
+  /* Backgrounds */
+  --color-bg: #090D1A;
+  --color-surface: #111827;
+  --color-surface-hover: #1A2436;
+  --color-sidebar: #0D1322;
+
+  /* Text */
+  --color-text: #F1F5F9;
+  --color-text-secondary: #94A3B8;
+  --color-text-muted: #64748B;
+
+  /* Status Colors */
+  --color-success: #10B981;
+  --color-warning: #F59E0B;
+  --color-danger: #EF4444;
+  --color-info: #38BDF8;
+
+  /* Borders */
+  --color-border: rgba(148, 163, 184, 0.14);
+
+  /* Typography */
+  --font-primary: Inter, system-ui, sans-serif;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  /* Corners */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+
+  /* Effects */
+  --shadow-card: 0 8px 30px rgba(0, 0, 0, 0.25);
+  --shadow-glow: 0 0 24px rgba(139, 92, 246, 0.16);
+}
