@@ -22,7 +22,7 @@ const navigation = [
       { name: "Dashboard", path: "/dashboard", icon: LayoutDashboard },
       { name: "Incident Center", path: "/incidents", icon: Ticket },
       { name: "Audit Center", path: "/audit", icon: ClipboardList },
-      { name: "Team Analytics", path: "/analytics", icon: ChartNoAxesCombined },
+      { name: "Department Analytics", path: "/analytics", icon: ChartNoAxesCombined },
     ],
   },
   {
